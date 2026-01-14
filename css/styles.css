@@ -1,0 +1,1295 @@
+@charset "UTF-8";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  overflow-x: hidden;
+  transition: all 0.3s ease;
+}
+
+.modern-navbar {
+  background: rgba(255, 255, 255, 0.95) !important;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.15);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  padding: 0.5rem 0;
+}
+.modern-navbar .modern-brand {
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.modern-navbar .modern-brand .brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.modern-navbar .modern-brand .brand-logo .logo-circle {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #00b7a9, #4DB6E3);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 15px rgba(0, 183, 169, 0.3);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+.modern-navbar .modern-brand .brand-logo .logo-circle::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transform: rotate(45deg);
+  transition: all 0.3s ease;
+  opacity: 0;
+}
+.modern-navbar .modern-brand .brand-logo .logo-circle:hover::before {
+  opacity: 1;
+  animation: shine 0.6s ease;
+}
+.modern-navbar .modern-brand .brand-logo .brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+.modern-navbar .modern-brand .brand-logo .brand-text .brand-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #00b7a9;
+  letter-spacing: -0.5px;
+}
+.modern-navbar .modern-brand .brand-logo .brand-text .brand-suffix {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #4DB6E3;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.modern-navbar .modern-brand:hover .logo-circle {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 183, 169, 0.4);
+}
+.modern-navbar .free-palestine-container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.1) 0%, rgba(206, 17, 38, 0.15) 25%, rgba(255, 255, 255, 0.2) 50%, rgba(0, 122, 61, 0.15) 100%);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: 1px solid rgba(206, 17, 38, 0.3);
+  animation: pulse-glow 3s infinite;
+  position: relative;
+  overflow: hidden;
+}
+.modern-navbar .free-palestine-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  animation: shine-palestine 2s infinite;
+}
+.modern-navbar .free-palestine-container .palestine-flag {
+  position: relative;
+  width: 24px;
+  height: 16px;
+  border-radius: 3px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  animation: wave-flag 2s ease-in-out infinite;
+}
+.modern-navbar .free-palestine-container .palestine-flag .flag-stripe {
+  width: 100%;
+  height: 33.33%;
+}
+.modern-navbar .free-palestine-container .palestine-flag .flag-stripe.black {
+  background-color: #000000;
+}
+.modern-navbar .free-palestine-container .palestine-flag .flag-stripe.white {
+  background-color: #ffffff;
+}
+.modern-navbar .free-palestine-container .palestine-flag .flag-stripe.green {
+  background-color: #007A3D;
+}
+.modern-navbar .free-palestine-container .palestine-flag .flag-triangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 8px 0 8px 12px;
+  border-color: transparent transparent transparent #CE1126;
+}
+.modern-navbar .free-palestine-container .palestine-text {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #333;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8);
+  animation: text-glow 2s ease-in-out infinite alternate;
+}
+.modern-navbar .free-palestine-container .solidarity-hearts {
+  display: flex;
+  gap: 0.25rem;
+}
+.modern-navbar .free-palestine-container .solidarity-hearts .heart {
+  animation: float-heart 1.5s ease-in-out infinite;
+}
+.modern-navbar .free-palestine-container .solidarity-hearts .heart:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.modern-navbar .free-palestine-container .solidarity-hearts .heart:nth-child(3) {
+  animation-delay: 0.4s;
+}
+.modern-navbar .free-palestine-container:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.15) 0%, rgba(206, 17, 38, 0.25) 25%, rgba(255, 255, 255, 0.3) 50%, rgba(0, 122, 61, 0.25) 100%);
+  box-shadow: 0 8px 25px rgba(206, 17, 38, 0.4), 0 4px 15px rgba(0, 122, 61, 0.3);
+}
+.modern-navbar .role-toggle-modern .toggle-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 25px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.modern-navbar .role-toggle-modern .toggle-wrapper .role-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: #666;
+  transition: all 0.3s ease;
+}
+.modern-navbar .role-toggle-modern .toggle-wrapper .role-label.active {
+  color: #00b7a9;
+  font-weight: 600;
+}
+.modern-navbar .role-toggle-modern .toggle-wrapper .role-label i {
+  font-size: 0.85rem;
+}
+.modern-navbar .role-toggle-modern .toggle-wrapper .modern-toggle-switch {
+  position: relative;
+}
+.modern-navbar .role-toggle-modern .toggle-wrapper .modern-toggle-switch .toggle-input {
+  display: none;
+}
+.modern-navbar .role-toggle-modern .toggle-wrapper .modern-toggle-switch .toggle-track {
+  display: block;
+  width: 70px;
+  height: 35px;
+  background: linear-gradient(135deg, #e2e8f0, #f1f5f9);
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+.modern-navbar .role-toggle-modern .toggle-wrapper .modern-toggle-switch .toggle-track .toggle-thumb {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 29px;
+  height: 29px;
+  background: white;
+  border-radius: 50%;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.modern-navbar .role-toggle-modern .toggle-wrapper .modern-toggle-switch .toggle-track .toggle-thumb .toggle-icon {
+  position: absolute;
+  transition: all 0.3s ease;
+  font-size: 0.8rem;
+}
+.modern-navbar .role-toggle-modern .toggle-wrapper .modern-toggle-switch .toggle-track .toggle-thumb .toggle-icon.doctor-icon {
+  opacity: 1;
+  color: #00b7a9;
+}
+.modern-navbar .role-toggle-modern .toggle-wrapper .modern-toggle-switch .toggle-track .toggle-thumb .toggle-icon.patient-icon {
+  opacity: 0;
+  color: #fd926e;
+}
+.modern-navbar .role-toggle-modern .toggle-wrapper .modern-toggle-switch .toggle-input:checked + .toggle-track {
+  background: linear-gradient(135deg, #20B2AA, #fd926e);
+}
+.modern-navbar .role-toggle-modern .toggle-wrapper .modern-toggle-switch .toggle-input:checked + .toggle-track .toggle-thumb {
+  transform: translateX(35px);
+}
+.modern-navbar .role-toggle-modern .toggle-wrapper .modern-toggle-switch .toggle-input:checked + .toggle-track .toggle-thumb .doctor-icon {
+  opacity: 0;
+}
+.modern-navbar .role-toggle-modern .toggle-wrapper .modern-toggle-switch .toggle-input:checked + .toggle-track .toggle-thumb .patient-icon {
+  opacity: 1;
+}
+.modern-navbar .modern-nav .modern-link {
+  position: relative;
+  color: #333 !important;
+  font-weight: 500;
+  padding: 0.75rem 1rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+.modern-navbar .modern-nav .modern-link .link-text {
+  position: relative;
+  z-index: 2;
+}
+.modern-navbar .modern-nav .modern-link .link-underline {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #00b7a9, #4DB6E3);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  transform: translateX(-50%);
+}
+.modern-navbar .modern-nav .modern-link:hover {
+  color: #00b7a9 !important;
+}
+.modern-navbar .modern-nav .modern-link:hover .link-underline {
+  width: 80%;
+}
+.modern-navbar .modern-nav .cta-nav-button {
+  background: linear-gradient(135deg, #00b7a9, #4DB6E3);
+  color: white !important;
+  border-radius: 25px;
+  padding: 0.75rem 1.5rem;
+  margin-left: 1rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 183, 169, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.modern-navbar .modern-nav .cta-nav-button .cta-arrow {
+  transition: transform 0.3s ease;
+}
+.modern-navbar .modern-nav .cta-nav-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 183, 169, 0.4);
+}
+.modern-navbar .modern-nav .cta-nav-button:hover .cta-arrow {
+  transform: translateX(3px);
+}
+.modern-navbar .modern-toggler {
+  border: none;
+  padding: 0.5rem;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  position: relative;
+}
+.modern-navbar .modern-toggler .toggler-line {
+  display: block;
+  width: 25px;
+  height: 2px;
+  background: #00b7a9;
+  margin: 5px auto;
+  transition: all 0.3s ease;
+  border-radius: 2px;
+}
+.modern-navbar .modern-toggler:focus {
+  box-shadow: none;
+}
+.modern-navbar .modern-toggler.collapsed .toggler-line:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+.modern-navbar .modern-toggler.collapsed .toggler-line:nth-child(2) {
+  opacity: 0;
+}
+.modern-navbar .modern-toggler.collapsed .toggler-line:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+.navbar-scrolled {
+  background: rgba(255, 255, 255, 0.98) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 0.25rem 0;
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: translate(-50%, -50%) scale(0.8);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.2);
+    opacity: 0.1;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(0.8);
+    opacity: 0.8;
+  }
+}
+@keyframes shine {
+  0% {
+    transform: translateX(-100%) translateY(-100%) rotate(45deg);
+  }
+  100% {
+    transform: translateX(100%) translateY(100%) rotate(45deg);
+  }
+}
+@keyframes navbar-slide-down {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+.hero-section {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.hero-section .hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #00b7a9 0%, #4DB6E3 50%, #1565C0 100%);
+  transition: all 0.8s ease;
+  z-index: -1;
+}
+.hero-section .hero-background::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+}
+.hero-section .hero-content {
+  color: white;
+  z-index: 2;
+}
+.hero-section .hero-content .hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+.hero-section .hero-content .hero-title .highlight {
+  color: #FBC02D;
+  position: relative;
+}
+.hero-section .hero-content .hero-title .highlight::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #FBC02D;
+  border-radius: 2px;
+}
+.hero-section .hero-content .hero-description {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+  max-width: 500px;
+}
+.hero-section .hero-content .hero-actions .btn {
+  padding: 15px 30px;
+  font-weight: 600;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+.hero-section .hero-content .hero-actions .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+.hero-section .hero-content .hero-actions .btn-primary {
+  background: #FBC02D;
+  border: none;
+  color: #333;
+}
+.hero-section .hero-content .hero-actions .btn-primary:hover {
+  background: rgb(251.953271028, 207.0140186916, 95.046728972);
+}
+.hero-section .hero-content .hero-actions .btn-outline-light {
+  border: 2px solid white;
+}
+.hero-section .hero-content .hero-actions .btn-outline-light:hover {
+  background: white;
+  color: #00b7a9;
+}
+.hero-section .hero-visual-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 600px;
+  position: relative;
+}
+.hero-section .hero-visual-container .doctor-visual,
+.hero-section .hero-visual-container .patient-visual {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  opacity: 0;
+  transform: scale(0.8) rotateY(90deg);
+}
+.hero-section .hero-visual-container .doctor-visual.active,
+.hero-section .hero-visual-container .patient-visual.active {
+  opacity: 1;
+  transform: scale(1) rotateY(0deg);
+}
+.hero-section .hero-visual-container .image-frame {
+  position: relative;
+  width: 350px;
+  height: 450px;
+  margin: 0 auto;
+}
+.hero-section .hero-visual-container .image-frame .image-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  z-index: 2;
+}
+.hero-section .hero-visual-container .image-frame .professional-image {
+  width: 100%;
+  height: 100%;
+  background: white;
+  border-radius: 25px;
+  padding: 2rem;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.hero-section .hero-visual-container .image-frame .professional-image::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100px;
+  background: linear-gradient(135deg, #00b7a9, #4DB6E3);
+  z-index: 1;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .image-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .doctor-avatar,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-avatar {
+  position: relative;
+  margin-bottom: 2rem;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .doctor-avatar .avatar-circle,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-avatar .avatar-circle {
+  width: 230px;
+  height: 230px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  color: #00b7a9;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  border: 4px solid white;
+  position: relative;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .doctor-avatar .avatar-circle::before,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-avatar .avatar-circle::before {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  background: linear-gradient(135deg, #00b7a9, #4DB6E3);
+  border-radius: 50%;
+  z-index: -1;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .doctor-avatar .status-indicator,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-avatar .status-indicator {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  width: 20px;
+  height: 20px;
+  background: #66BB6A;
+  border-radius: 50%;
+  border: 3px solid white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+.hero-section .hero-visual-container .image-frame .professional-image .doctor-avatar .status-indicator i,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-avatar .status-indicator i {
+  font-size: 0.6rem;
+  color: white;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .doctor-avatar .health-indicator,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-avatar .health-indicator {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .doctor-avatar .health-indicator .health-ring,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-avatar .health-indicator .health-ring {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: conic-gradient(#fd926e 0deg 331deg, #e2e8f0 331deg 360deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .doctor-avatar .health-indicator .health-ring::before,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-avatar .health-indicator .health-ring::before {
+  content: "";
+  width: 25px;
+  height: 25px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .doctor-avatar .health-indicator .health-ring .health-percentage,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-avatar .health-indicator .health-ring .health-percentage {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #fd926e;
+  position: relative;
+  z-index: 1;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .professional-info,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-info {
+  flex: 1;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .professional-info h4,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-info h4 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #0F172A;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .professional-info p,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-info p {
+  color: #64748B;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .professional-info .credentials,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-info .credentials {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .professional-info .credentials .badge,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-info .credentials .badge {
+  background: linear-gradient(135deg, #00b7a9, #4DB6E3);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .professional-info .health-stats,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-info .health-stats {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 1rem;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .professional-info .health-stats .stat,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-info .health-stats .stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .professional-info .health-stats .stat i,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-info .health-stats .stat i {
+  color: #fd926e;
+  font-size: 1.2rem;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .professional-info .health-stats .stat span,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-info .health-stats .stat span {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #0F172A;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .medical-elements,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-elements {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .medical-elements .floating-icon,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-elements .floating-icon {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  color: #00b7a9;
+  font-size: 1.2rem;
+  animation: float 3s ease-in-out infinite;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .medical-elements .floating-icon.stethoscope,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-elements .floating-icon.stethoscope {
+  top: 20%;
+  right: -10px;
+  animation-delay: 0s;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .medical-elements .floating-icon.heartbeat,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-elements .floating-icon.heartbeat {
+  top: 50%;
+  left: -10px;
+  animation-delay: 1s;
+  color: #E04646;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .medical-elements .floating-icon.medical-chart,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-elements .floating-icon.medical-chart {
+  bottom: 30%;
+  right: -5px;
+  animation-delay: 2s;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .medical-elements .floating-icon.appointment,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-elements .floating-icon.appointment {
+  top: 25%;
+  right: -10px;
+  animation-delay: 0.5s;
+  color: #fd926e;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .medical-elements .floating-icon.video-call,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-elements .floating-icon.video-call {
+  top: 55%;
+  left: -10px;
+  animation-delay: 1.5s;
+  color: #20B2AA;
+}
+.hero-section .hero-visual-container .image-frame .professional-image .medical-elements .floating-icon.health-monitor,
+.hero-section .hero-visual-container .image-frame .professional-image .patient-elements .floating-icon.health-monitor {
+  bottom: 25%;
+  right: -5px;
+  animation-delay: 2.5s;
+  color: #fd926e;
+}
+.hero-section .hero-visual-container .image-frame .frame-effects {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+.hero-section .hero-visual-container .image-frame .frame-effects .glow-effect {
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  right: -20px;
+  bottom: -20px;
+  border-radius: 35px;
+  opacity: 0.6;
+  filter: blur(20px);
+}
+.hero-section .hero-visual-container .image-frame .frame-effects .glow-effect.doctor-glow {
+  background: linear-gradient(135deg, #00b7a9, #4DB6E3);
+}
+.hero-section .hero-visual-container .image-frame .frame-effects .glow-effect.patient-glow {
+  background: linear-gradient(135deg, #20B2AA, #fd926e);
+}
+.hero-section .hero-visual-container .image-frame .frame-effects .pulse-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 120%;
+  height: 120%;
+  border: 2px solid #00b7a9;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  animation: pulse-ring 2s infinite;
+  opacity: 0.3;
+}
+.hero-section .hero-visual-container .image-frame .frame-effects .pulse-ring.patient-pulse {
+  border-color: #fd926e;
+}
+.hero-section .hero-visual-container .image-frame.patient-frame .professional-image::before {
+  background: linear-gradient(135deg, #20B2AA, #fd926e);
+}
+.hero-section .hero-visual-container .image-frame.patient-frame .avatar-circle {
+  color: #fd926e;
+}
+.hero-section .hero-visual-container .image-frame.patient-frame .avatar-circle::before {
+  background: linear-gradient(135deg, #20B2AA, #fd926e);
+}
+
+.features-section {
+  background: #F8FAFC;
+  transition: all 0.3s ease;
+}
+.features-section .section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin-bottom: 1rem;
+}
+.features-section .section-subtitle {
+  font-size: 1.125rem;
+  color: #64748B;
+  max-width: 600px;
+  margin: 0 auto;
+}
+.features-section .feature-card {
+  padding: 2rem;
+  border-radius: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  height: 100%;
+}
+.features-section .feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+.features-section .feature-card .feature-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  background: linear-gradient(135deg, #00b7a9, #4DB6E3);
+  color: white;
+  font-size: 2rem;
+}
+.features-section .feature-card h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #0F172A;
+}
+.features-section .feature-card p {
+  color: #64748B;
+  line-height: 1.6;
+}
+.features-section .patient-card {
+  background: rgba(248, 250, 252, 0.8);
+}
+.features-section .patient-card .patient-icon {
+  background: linear-gradient(135deg, #20B2AA, #fd926e);
+}
+
+.about-section {
+  background: white;
+}
+.about-section .about-content .section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin-bottom: 1.5rem;
+}
+.about-section .about-content .about-description {
+  font-size: 1.125rem;
+  color: #64748B;
+  margin-bottom: 2rem;
+  line-height: 1.8;
+}
+.about-section .about-content .about-stats {
+  display: flex;
+  gap: 2rem;
+}
+.about-section .about-content .about-stats .stat-item {
+  text-align: center;
+}
+.about-section .about-content .about-stats .stat-item .stat-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #00b7a9;
+  margin-bottom: 0.5rem;
+}
+.about-section .about-content .about-stats .stat-item .stat-label {
+  color: #64748B;
+  font-weight: 500;
+}
+.about-section .about-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.about-section .about-visual .about-image {
+  width: 400px;
+  height: 300px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #00b7a9, #4DB6E3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 4rem;
+  transition: all 0.5s ease;
+}
+.about-section .about-visual .about-image::before {
+  content: "🏥";
+}
+
+.cta-section {
+  background: linear-gradient(135deg, #00b7a9 0%, #4DB6E3 100%);
+  color: white;
+  text-align: center;
+  transition: all 0.8s ease;
+}
+.cta-section .cta-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.cta-section .cta-description {
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+.cta-section .btn-cta {
+  background: #FBC02D;
+  color: #333;
+  border: none;
+  padding: 15px 40px;
+  font-size: 1.125rem;
+  font-weight: 600;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+.cta-section .btn-cta:hover {
+  background: rgb(251.953271028, 207.0140186916, 95.046728972);
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.footer {
+  background: #0F172A;
+  color: white;
+}
+.footer .footer-brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.footer .footer-brand i {
+  color: #E04646;
+}
+.footer .footer-description {
+  color: #CBD5E1;
+  margin-bottom: 1rem;
+}
+.footer .footer-links {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+.footer .footer-links a {
+  color: #CBD5E1;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.footer .footer-links a:hover {
+  color: white;
+}
+.footer .footer-social {
+  display: flex;
+  gap: 1rem;
+}
+.footer .footer-social a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #64748B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.footer .footer-social a:hover {
+  background: #00b7a9;
+  transform: translateY(-2px);
+}
+.footer .footer-divider {
+  border-color: #64748B;
+  margin: 2rem 0;
+}
+.footer .footer-copyright {
+  color: #CBD5E1;
+  margin: 0;
+}
+
+body.patient-mode .hero-section .hero-background {
+  background: linear-gradient(135deg, #20B2AA 0%, #fd926e 50%, rgb(254.387755102, 221.6326530612, 210.612244898) 100%);
+}
+body.patient-mode .cta-section {
+  background: linear-gradient(135deg, #20B2AA 0%, #fd926e 100%);
+}
+body.patient-mode .modern-navbar .modern-brand .brand-logo .logo-circle {
+  background: linear-gradient(135deg, #20B2AA, #fd926e);
+}
+body.patient-mode .modern-navbar .modern-brand .brand-text .brand-name {
+  color: #20B2AA;
+}
+body.patient-mode .modern-navbar .modern-brand .brand-text .brand-suffix {
+  color: #fd926e;
+}
+body.patient-mode .modern-navbar .modern-nav .modern-link:hover {
+  color: #20B2AA !important;
+}
+body.patient-mode .modern-navbar .modern-nav .modern-link:hover .link-underline {
+  background: linear-gradient(90deg, #20B2AA, #fd926e);
+}
+body.patient-mode .modern-navbar .cta-nav-button {
+  background: linear-gradient(135deg, #20B2AA, #fd926e);
+}
+body.patient-mode .role-label.active {
+  color: #fd926e !important;
+}
+body.patient-mode .feature-card .feature-icon {
+  background: linear-gradient(135deg, #20B2AA, #fd926e);
+}
+body.patient-mode .about-stats .stat-number {
+  color: #fd926e;
+}
+body.patient-mode .patient-visual .glow-effect {
+  background: linear-gradient(135deg, #20B2AA, #fd926e);
+}
+
+.glass-morphism {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #00b7a9 0%, #4DB6E3 100%);
+}
+
+.patient-gradient-bg {
+  background: linear-gradient(135deg, #20B2AA 0%, #fd926e 100%);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes slideInFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@keyframes slideInFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+@keyframes heartbeat {
+  0%, 50%, 100% {
+    transform: scale(1);
+  }
+  25%, 75% {
+    transform: scale(1.1);
+  }
+}
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.animate-slide-in-left {
+  animation: slideInFromLeft 0.8s ease-out;
+}
+
+.animate-slide-in-right {
+  animation: slideInFromRight 0.8s ease-out;
+}
+
+.animate-pulse {
+  animation: pulse 2s infinite;
+}
+
+.animate-heartbeat {
+  animation: heartbeat 1.5s infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.shimmer-effect {
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.2) 50%, transparent 100%);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
+
+.loading-dots::after {
+  content: "";
+  animation: loading-dots 1.5s infinite;
+}
+
+@keyframes loading-dots {
+  0%, 20% {
+    content: "";
+  }
+  40% {
+    content: ".";
+  }
+  60% {
+    content: "..";
+  }
+  80%, 100% {
+    content: "...";
+  }
+}
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 8px rgba(206, 17, 38, 0.4), 0 0 15px rgba(0, 122, 61, 0.2);
+    border-color: rgba(206, 17, 38, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(206, 17, 38, 0.7), 0 0 35px rgba(0, 122, 61, 0.5), 0 0 45px rgba(0, 0, 0, 0.3);
+    border-color: rgba(206, 17, 38, 0.6);
+  }
+}
+@keyframes shine-palestine {
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+@keyframes wave-flag {
+  0%, 100% {
+    transform: rotateY(0deg);
+  }
+  25% {
+    transform: rotateY(-5deg);
+  }
+  75% {
+    transform: rotateY(5deg);
+  }
+}
+@keyframes text-glow {
+  0% {
+    color: #333;
+    text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8);
+  }
+  100% {
+    color: #CE1126;
+    text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8), 0 0 10px rgba(206, 17, 38, 0.5);
+  }
+}
+@keyframes float-heart {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-3px) scale(1.1);
+  }
+}
+@media (max-width: 768px) {
+  .modern-navbar .free-palestine-container {
+    order: 2;
+    margin: 0.5rem 0;
+  }
+  .modern-navbar .free-palestine-container .palestine-text {
+    font-size: 0.8rem;
+  }
+  .modern-navbar .free-palestine-container .palestine-flag {
+    width: 20px;
+    height: 14px;
+  }
+  .modern-navbar .role-toggle-modern {
+    order: 3;
+    width: 100%;
+    margin-top: 1rem;
+  }
+  .modern-navbar .role-toggle-modern .toggle-wrapper {
+    justify-content: center;
+  }
+  .modern-navbar .modern-nav .cta-nav-button {
+    margin-left: 0;
+    margin-top: 1rem;
+    text-align: center;
+  }
+  .hero-content .hero-title {
+    font-size: 2.5rem;
+  }
+  .hero-visual-container {
+    height: 400px;
+  }
+  .hero-visual-container .image-frame {
+    width: 280px;
+    height: 360px;
+  }
+  .hero-visual-container .image-frame .professional-image {
+    padding: 1.5rem;
+  }
+  .hero-visual-container .image-frame .professional-image .doctor-avatar .avatar-circle,
+  .hero-visual-container .image-frame .professional-image .patient-avatar .avatar-circle {
+    width: 80px;
+    height: 80px;
+    font-size: 2rem;
+  }
+  .hero-visual-container .image-frame .professional-image .floating-icon {
+    width: 30px;
+    height: 30px;
+    font-size: 1rem;
+  }
+  .about-stats {
+    justify-content: center;
+  }
+  .about-stats .stat-item {
+    margin: 0 1rem;
+  }
+  .footer-links,
+  .footer-social {
+    justify-content: center;
+  }
+}
+@media (max-width: 576px) {
+  .modern-navbar .modern-brand .brand-logo .logo-circle {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+  }
+  .modern-navbar .modern-brand .brand-logo .brand-text .brand-name {
+    font-size: 1.2rem;
+  }
+  .modern-navbar .modern-brand .brand-logo .brand-text .brand-suffix {
+    font-size: 0.7rem;
+  }
+  .hero-content .hero-title {
+    font-size: 2rem;
+  }
+  .section-title {
+    font-size: 2rem !important;
+  }
+  .hero-visual-container {
+    height: 350px;
+  }
+  .hero-visual-container .image-frame {
+    width: 250px;
+    height: 320px;
+  }
+  .about-stats {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+.to-top-btn {
+  position: fixed;
+  z-index: 20;
+  bottom: 20px;
+  right: 20px;
+  opacity: 0;
+  width: 52px;
+  height: 52px;
+  border: none;
+  border-radius: 50%;
+  outline: none;
+  background-color: #44434a;
+  cursor: pointer;
+  transition: all 0.5s ease-in-out;
+}
+
+.to-top-btn:hover {
+  background-color: #1d1d21;
+}
+
+.to-top-btn img {
+  margin-bottom: 0.25rem;
+  width: 18px;
+}
+
+.show {
+  opacity: 1;
+}

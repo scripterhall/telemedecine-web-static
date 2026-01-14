@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>TéléMédecine Pro - Plateforme de Santé Numérique</title>
+        <meta name="description"
+            content="Plateforme professionnelle de télémédecine pour médecins et patients. Consultations en ligne, gestion des dossiers médicaux et soins à distance.">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet" href="css/bootstrap.css">
+        <link rel="stylesheet" href="css/fontawesome.css">
+        <link rel="stylesheet" href="css/animate.css">
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+        <!-- Navigation Moderne 2025 -->
+        <nav class="navbar navbar-expand-lg fixed-top modern-navbar"
+            id="mainNavbar">
+            <div class="container-fluid px-4">
+                <!-- Brand avec logo sophistiqué -->
+                <a class="navbar-brand modern-brand" href="#" id="navbarBrand">
+                    <div class="brand-logo">
+                        <div class="logo-circle">
+                            <i
+                                class="fas fa-heartbeat animate-heartbeat "></i>
+
+                        </div>
+                        <div class="brand-text">
+                            <span class="brand-name">TunisDoct</span>
+                            <span class="brand-suffix">Pro</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Toggle Switch Amélioré -->
+                <div class="role-toggle-modern">
+                    <div class="toggle-wrapper">
+                        <span class="role-label doctor-label" id="doctorLabel">
+                            <i class="fas fa-user-md"></i>
+                            <span>Médecin</span>
+                        </span>
+                        <div class="modern-toggle-switch">
+                            <input type="checkbox" id="roleToggle"
+                                class="toggle-input">
+                            <label for="roleToggle" class="toggle-track">
+                                <span class="toggle-thumb">
+                                    <span class="toggle-icon doctor-icon">
+                                        <i class="fas fa-stethoscope"></i>
+                                    </span>
+                                    <span class="toggle-icon patient-icon">
+                                        <i class="fas fa-user"></i>
+                                    </span>
+                                </span>
+                            </label>
+                        </div>
+                        <span class="role-label patient-label"
+                            id="patientLabel">
+                            <span>Patient</span>
+                            <i class="fas fa-user"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Free Palestine Message -->
+                <div class="free-palestine-container "
+                    style="margin-left: 220px;">
+                    <div class="palestine-flag">
+                        <div class="flag-stripe black"></div>
+                        <div class="flag-stripe white"></div>
+                        <div class="flag-stripe green"></div>
+                        <div class="flag-triangle red"></div>
+                    </div>
+                    <span class="palestine-text fw-bold">Free Palestine</span>
+                    <div class="solidarity-hearts">
+                        <span class="heart">❤️</span>
+                        <span class="heart">❤️</span>
+                        <span class="heart">❤️</span>
+                    </div>
+                </div>
+
+                <!-- Hamburger moderne -->
+                <button class="navbar-toggler modern-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="toggler-line"></span>
+                    <span class="toggler-line"></span>
+                    <span class="toggler-line"></span>
+                </button>
+
+                <!-- Navigation links -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto modern-nav">
+                        <li class="nav-item">
+                            <a class="nav-link modern-link" href="#features">
+                                <span class="link-text">Fonctionnalités</span>
+                                <span class="link-underline"></span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link modern-link" href="#about">
+                                <span class="link-text">À propos</span>
+                                <span class="link-underline"></span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link modern-link" href="#contact">
+                                <span class="link-text">Contact</span>
+                                <span class="link-underline"></span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link cta-nav-button"
+                                href="http://localhost:4200/auth">
+                                <span class="cta-text">Se Connecter</span>
+                                <i class="fas fa-arrow-right cta-arrow"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Section Hero -->
+        <section class="hero-section" id="heroSection">
+            <div class="hero-background"></div>
+            <div class="container">
+                <div class="row align-items-center min-vh-100">
+                    <div class="col-lg-6">
+                        <div
+                            class="hero-content animate__animated animate__fadeInLeft">
+                            <h1 class="hero-title" id="heroTitle">
+                                Soins de Santé <span
+                                    class="highlight">Numériques</span>
+                                Professionnels
+                            </h1>
+                            <p class="hero-description" id="heroDescription">
+                                Plateforme sécurisée de télémédecine pour des
+                                consultations médicales de qualité à distance.
+                            </p>
+                            <div class="hero-actions">
+                                <a href="http://localhost:4200/auth"
+                                    class="btn btn-primary btn-lg me-3"
+                                    id="ctaButton">
+                                    <i class="fas fa-play me-2"></i>
+                                    Commencer l'Expérience
+                                </a>
+                                <a href="#features"
+                                    class="btn btn-outline-light btn-lg">
+                                    En savoir plus
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div
+                            class="hero-visual-container animate__animated animate__fadeInRight"
+                            id="heroVisual">
+                            <!-- Image Médecin -->
+                            <div class="doctor-visual active" id="doctorVisual">
+                                <div class="image-frame doctor-frame">
+                                    <div class="image-container">
+                                        <div
+                                            class="professional-image doctor-image">
+                                            <div class="image-content">
+                                                <div class="doctor-avatar">
+                                                    <div>
+
+                                                        <!-- zone image medecin -->
+                                                        <img
+                                                            src="assets/medecin.jpg"
+                                                            alt="Dr. Sarah Martin"
+                                                            class="img-fluid avatar-circle"
+                                                            style="object-fit: scale-down;">
+                                                        <!-- fin zone image medecin -->
+                                                    </div>
+
+                                                    <div
+                                                        class="status-indicator doctor-status">
+                                                        <i
+                                                            class="fas fa-circle"></i>
+                                                    </div>
+                                                </div>
+                                                <div class="professional-info">
+                                                    <h4>Dr. Sarah Martin</h4>
+                                                    <p>Médecin Généraliste</p>
+                                                    <div class="credentials">
+                                                        <span class="badge">15+
+                                                            ans
+                                                            d'expérience</span>
+                                                        <span
+                                                            class="badge">Certifié</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="medical-elements">
+                                                <div
+                                                    class="floating-icon stethoscope">
+                                                    <i
+                                                        class="fas fa-stethoscope"></i>
+                                                </div>
+                                                <div
+                                                    class="floating-icon heartbeat">
+                                                    <i
+                                                        class="fas fa-heartbeat"></i>
+                                                </div>
+                                                <div
+                                                    class="floating-icon medical-chart">
+                                                    <i
+                                                        class="fas fa-chart-line"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="frame-effects">
+                                        <div
+                                            class="glow-effect doctor-glow"></div>
+                                        <div class="pulse-ring"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Image Patient -->
+                            <div class="patient-visual" id="patientVisual">
+                                <div class="image-frame patient-frame">
+                                    <div class="image-container">
+                                        <div
+                                            class="professional-image patient-image">
+                                            <div class="image-content">
+                                                <div class="patient-avatar">
+                                                    <div class>
+                                                        <!-- zone image patient -->
+                                                        <img
+                                                            src="assets/patient.jpg"
+                                                            alt="Marie Dubois"
+                                                            width="100"
+                                                            height="100"
+                                                            class="img-fluid avatar-circle"
+                                                            style="object-fit: scale-down;">
+                                                        <!-- fin zone image patient -->
+                                                    </div>
+                                                    <div
+                                                        class="health-indicator">
+                                                        <div
+                                                            class="health-ring">
+                                                            <span
+                                                                class="health-percentage">90%</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="patient-info">
+                                                    <h4>Marie Dubois</h4>
+                                                    <p>Patiente Active</p>
+                                                    <div class="health-stats">
+                                                        <div class="stat">
+                                                            <i
+                                                                class="fas fa-heart"></i>
+                                                            <span>72 BPM</span>
+                                                        </div>
+                                                        <div class="stat">
+                                                            <i
+                                                                class="fas fa-thermometer-half"></i>
+                                                            <span>36.5°C</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="patient-elements">
+                                                <div
+                                                    class="floating-icon appointment">
+                                                    <i
+                                                        class="fas fa-calendar-check"></i>
+                                                </div>
+                                                <div
+                                                    class="floating-icon video-call">
+                                                    <i class="fas fa-video"></i>
+                                                </div>
+                                                <div
+                                                    class="floating-icon health-monitor">
+                                                    <i
+                                                        class="fas fa-cart-plus"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="frame-effects">
+                                        <div
+                                            class="glow-effect patient-glow"></div>
+                                        <div
+                                            class="pulse-ring patient-pulse"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Fonctionnalités -->
+        <section id="features" class="features-section py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center mb-5">
+                        <h2 class="section-title"
+                            id="featuresTitle">Fonctionnalités Avancées</h2>
+                        <p class="section-subtitle" id="featuresSubtitle">Des
+                            outils professionnels pour une médecine moderne</p>
+                    </div>
+                </div>
+
+                <!-- Features Médecin -->
+                <div class="features-content" id="doctorFeatures">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="feature-card glass-morphism">
+                                <div class="feature-icon">
+                                    <i class="fas fa-user-md"></i>
+                                </div>
+                                <h4>Consultation Médicale</h4>
+                                <p>Effectuez des consultations en ligne
+                                    sécurisées avec vos patients via
+                                    vidéoconférence intégrée.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="feature-card glass-morphism">
+                                <div class="feature-icon">
+                                    <i class="fas fa-file-medical"></i>
+                                </div>
+                                <h4>Dossiers Médicaux</h4>
+                                <p>Accédez et gérez les dossiers médicaux
+                                    complets de vos patients en toute
+                                    sécurité.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="feature-card glass-morphism">
+                                <div class="feature-icon">
+                                    <i class="fas fa-calendar-check"></i>
+                                </div>
+                                <h4>Gestion Rendez-vous</h4>
+                                <p>Planifiez et organisez vos consultations avec
+                                    un système de réservation intelligent.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Features Patient -->
+                <div class="features-content d-none" id="patientFeatures">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="feature-card patient-card">
+                                <div class="feature-icon patient-icon">
+                                    <i class="fas fa-calendar-plus"></i>
+                                </div>
+                                <h4>Prendre Rendez-vous</h4>
+                                <p>Réservez facilement un rendez-vous avec votre
+                                    médecin selon vos disponibilités.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="feature-card patient-card">
+                                <div class="feature-icon patient-icon">
+                                    <i class="fas fa-video"></i>
+                                </div>
+                                <h4>Consultation Vidéo</h4>
+                                <p>Consultez votre médecin depuis chez vous via
+                                    notre plateforme de vidéoconférence
+                                    sécurisée.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="feature-card patient-card">
+                                <div class="feature-icon patient-icon">
+                                    <i class="fas fa-credit-card"></i>
+                                </div>
+                                <h4>Paiement en Ligne</h4>
+                                <p>Réglez vos consultations en toute sécurité
+                                    avec notre système de paiement intégré.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="feature-card patient-card">
+                                <div class="feature-icon patient-icon">
+                                    <i class="fas fa-file-medical-alt"></i>
+                                </div>
+                                <h4>Suivi Médical</h4>
+                                <p>Consultez votre historique médical et suivez
+                                    l'évolution de votre santé.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="feature-card patient-card">
+                                <div class="feature-icon patient-icon">
+                                    <i
+                                        class="fas fa-prescription-bottle-alt"></i>
+                                </div>
+                                <h4>Ordonnances</h4>
+                                <p>Recevez et gérez vos ordonnances numériques
+                                    directement sur la plateforme.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="feature-card patient-card">
+                                <div class="feature-icon patient-icon">
+                                    <i class="fas fa-bell"></i>
+                                </div>
+                                <h4>Rappels</h4>
+                                <p>Ne ratez jamais un rendez-vous grâce à nos
+                                    notifications et rappels automatiques.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section À propos -->
+        <section id="about" class="about-section py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="about-content">
+                            <h2 class="section-title" id="aboutTitle">La
+                                Télémédecine du Futur</h2>
+                            <p class="about-description" id="aboutDescription">
+                                Notre plateforme révolutionne l'accès aux soins
+                                de santé en connectant médecins et patients
+                                dans un environnement numérique sécurisé et
+                                professionnel.
+                            </p>
+                            <div class="about-stats">
+                                <div class="stat-item">
+                                    <div class="stat-number">1000+</div>
+                                    <div class="stat-label">Médecins</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">50K+</div>
+                                    <div class="stat-label">Patients</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">24/7</div>
+                                    <div class="stat-label">Support</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="about-visual">
+                            <div class="about-image" id="aboutImage">
+                                <!-- Image qui changera selon le rôle -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section CTA -->
+        <section class="cta-section py-5" id="ctaSection">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center">
+                        <h2 class="cta-title" id="ctaTitle">Prêt à Commencer
+                            ?</h2>
+                        <p class="cta-description" id="ctaDescription">
+                            Rejoignez des milliers de professionnels qui font
+                            confiance à notre plateforme.
+                        </p>
+                        <a href="http://localhost:4200/auth"
+                            class="btn btn-cta btn-lg" id="ctaButtonBottom">
+                            <i class="fas fa-rocket me-2"></i>
+                            <span id="ctaButtonText">Commencer
+                                l'Expérience</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer py-4" id="mainFooter">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="footer-brand">
+                            <i
+                                class="fas fa-heartbeat me-2 animate-heartbeat"></i>
+                            <span>TéléMédecine Pro</span>
+                        </div>
+                        <p class="footer-description">
+                            Plateforme sécurisée de télémédecine pour des soins
+                            de qualité à distance.
+                        </p>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="footer-links">
+                            <a href="#">Confidentialité</a>
+                            <a href="#">Conditions</a>
+                            <a href="#contact" id="contact">Contact</a>
+                        </div>
+                        <div class="footer-social">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <hr class="footer-divider">
+                <div class="row">
+                    <div class="col-12 text-center">
+                        <p class="footer-copyright">
+                            © 2025 TéléMédecine Pro. Tous droits réservés.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <button id="to-top" class="to-top-btn">
+            <img src="assets/up-arrow.png" alt />
+        </button>
+
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/script.js"></script>
+    </body>
+</html>
